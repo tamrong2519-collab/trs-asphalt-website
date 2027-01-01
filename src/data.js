@@ -170,6 +170,12 @@ export const projects = [
     siteTypes: 'ถนนและทางเข้าออกอาคาร',
     workScope: 'ขึ้นรูป บดอัด และเก็บขอบลูกระนาดยางมะตอย',
     images: [
+{"src":"/speed-bump/assets/images/bang-pu-finish.webp","alt":"ลูกระนาดยางมะตอยแถบสีเหลืองสลับขาวในนิคมอุตสาหกรรมบางปู","width":675,"height":900},
+{"src":"/speed-bump/assets/images/bang-pu-prep.webp","alt":"ช่างราดยางประสานบนพื้นคอนกรีตตามแนวลูกระนาด","width":675,"height":900},
+{"src":"/speed-bump/assets/images/bang-pu-shape.webp","alt":"ทีมงานเกลี่ยแอสฟัลท์คอนกรีตตามแนวขวางถนนหน้าโรงงาน","width":675,"height":900},
+{"src":"/speed-bump/assets/images/bang-pu-roller.webp","alt":"ช่างใช้รถบดเดินตามบดอัดสันลูกระนาดยางมะตอย","width":675,"height":900},
+{"src":"/speed-bump/assets/images/bang-pu-edge.webp","alt":"รถบดเดินตามบริเวณรอยต่อระหว่างลูกระนาดกับถนนคอนกรีต","width":675,"height":900},
+{"src":"/speed-bump/assets/images/bang-pu-paint.webp","alt":"ทีมงานทำแถบสีเหลืองบนลูกระนาดหน้าโรงงาน","width":675,"height":900},
       { src: '/images/projects-speed-bump-cover.webp', alt: 'ภาพหน้างานทีมงานใช้รถบดเดินตามบดอัดลูกระนาดยางมะตอย', width: 1280, height: 1280, coverPosition: 'center top' },
       { src: '/images/home-speed-bump-construction-01-20261031.jpg', alt: 'ทีมงานเตรียมพื้นผิวก่อนขึ้นรูปลูกระนาดยางมะตอย', width: 960, height: 1280 },
       { src: '/images/home-speed-bump-construction-02-20261031.jpg', alt: 'ทีมงานเกลี่ยยางมะตอยเพื่อขึ้นรูปลูกระนาดบนถนนคอนกรีต', width: 960, height: 1280 },

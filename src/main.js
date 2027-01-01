@@ -153,7 +153,7 @@ const portfolioFeaturedPhotos = {
  'asphalt-road':{src:'/asphalt/assets/images/panda-watcharaphon-paver.webp',position:'50% 60%'},
  'gravel-yard':{src:'/images/home-gravel-parking-blue-building-20261031.jpg',position:'50% 55%'},
  'stone-yard':{src:'/images/home-stone-chips-garden-02-20261031.jpg',position:'50% 80%'},
- 'speed-bump-work':{src:'/images/speed-bump-job-08.webp',position:'50% 80%'},
+ 'speed-bump-work':{src:'/speed-bump/assets/images/bang-pu-finish.webp',position:'50% 55%'},
  'parking-marking':{src:'/images/home-traffic-marking-road-04-20261031.jpg',position:'50% 70%'},
  'gravel-road':{src:'/images/home-gravel-road-open-area-04-20261031.jpg',position:'50% 15%'},
 };
@@ -336,7 +336,7 @@ if(page==='projects') {
    const label=p.imageKind==='illustration'?'ดูภาพประกอบ':'ดูภาพหน้างาน';
    return `<article class="project-card project-row" id="${escape(p.id)}" data-category="${escape(p.category)}">
     <button type="button" class="photo-button project-cover" data-project="${index}" aria-label="${label}: ${escape(p.title)}"><img src="${escape(cover.src)}" ${responsivePhotoAttributes(cover.src, undefined, base)} alt="${escape(cover.alt)}" width="${cover.width || 1280}" height="${cover.height || 960}" ${cover.coverPosition?`style="object-position:${escape(cover.coverPosition)}"`:''} loading="lazy"><span class="project-view" aria-hidden="true">${arrow}</span></button>
-    <div class="project-copy"><span class="project-category">${escape(categoryTitle(s))}</span><h3>${escape(p.title)}</h3>${p.location?`<p class="project-location">${icon('pin')}${escape(p.location)}</p>`:''}<p>${escape(p.description)}</p>${p.id==='asphalt-road'?`<a href="/asphalt/#panda-market" style="display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:6px 0">งานปูยางแอสฟัลท์ ตลาดนัดแพนด้า วัชระพล</a>`:''}
+    <div class="project-copy"><span class="project-category">${escape(categoryTitle(s))}</span><h3>${escape(p.title)}</h3>${p.location?`<p class="project-location">${icon('pin')}${escape(p.location)}</p>`:''}<p>${escape(p.description)}</p>${p.id==='speed-bump-work'?`<a href="/speed-bump/#bang-pu" style="display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:6px 0">งานทำลูกระนาดยางมะตอย นิคมอุตสาหกรรมบางปู</a>`:''}${p.id==='asphalt-road'?`<a href="/asphalt/#panda-market" style="display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:6px 0">งานปูยางแอสฟัลท์ ตลาดนัดแพนด้า วัชระพล</a>`:''}
      ${projectFacts(p)}${p.imageKind==='illustration'?'<p class="project-image-note">ภาพประกอบงานลาดยางมะตอย</p>':''}
      <div class="project-actions"><button type="button" class="project-gallery-open" data-project="${index}" aria-label="${label}ทั้งหมด: ${escape(p.title)}">${label}${p.images.length>1?`<span class="project-photo-count">${p.images.length} ภาพ</span>`:''}${arrow}</button></div>
     </div>
