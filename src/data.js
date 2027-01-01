@@ -54,6 +54,12 @@ export const projects = [
     siteTypes: 'ถนน ทางเข้าอาคาร ลานโรงเรียน และทางเดินในสวน',
     workScope: 'ปู เกลี่ย และบดอัดผิวลาดยางมะตอย',
     images: [
+{"src":"/asphalt/assets/images/panda-watcharaphon-paver.webp","alt":"รถปูแอสฟัลท์คอนกรีตและทีมงานหน้าแถวร้านค้าตลาดนัดแพนด้า วัชระพล","width":1200,"height":675},
+{"src":"/asphalt/assets/images/panda-watcharaphon-joint.webp","alt":"ช่างใช้คราดเกลี่ยยางมะตอยตามแนวรอยต่อระหว่างแถบที่ปู","width":1200,"height":675},
+{"src":"/asphalt/assets/images/panda-watcharaphon-steel.webp","alt":"รถบดล้อเหล็กบดอัดผิวทางฝั่งร้านค้าขณะรถปูทำงานฝั่งริมถนน","width":1200,"height":675},
+{"src":"/asphalt/assets/images/panda-watcharaphon-tyre.webp","alt":"รถบดล้อยางสีเหลืองบนลานแอสฟัลท์หน้าร้านค้าแถว A","width":1200,"height":675},
+{"src":"/asphalt/assets/images/panda-watcharaphon-overview.webp","alt":"แนวลาดยางมะตอยหน้าตลาดนัดแพนด้าขนานกับทางเท้าริมถนนวัชระพล","width":1200,"height":675},
+{"src":"/asphalt/assets/images/panda-watcharaphon-edge.webp","alt":"ผิวแอสฟัลท์หลังบดอัดตลอดแนวขอบพื้นหน้าร้านค้า","width":1200,"height":675},
       { src: '/images/asphalt-job-01.webp', alt: 'ภาพหน้างานลาดยางมะตอยบริเวณถนนและทางเข้าอาคาร' },
       { src: '/images/home-asphalt-road-work-01-20261031.jpg', alt: 'ทีมงานและรถบดกำลังปูและบดอัดยางมะตอยบนถนนข้างอาคาร', width: 1280, height: 720 },
       { src: '/images/home-asphalt-road-work-02-20261031.jpg', alt: 'รถบดและเครื่องปูยางมะตอยกำลังเก็บผิวถนนข้างแนวกำแพง', width: 1280, height: 960 },
